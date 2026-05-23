@@ -1,0 +1,9 @@
+INDEX VERSION 1.4+C:\Users\ADMIN\eclipse-workspace\.metadata\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+679471055.index
+3194199858.index
+1098009243.index
+3878119391.index
+2380681612.index
+2511453716.index
+2548267492.index
+3880968735.index

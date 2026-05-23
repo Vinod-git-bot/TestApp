@@ -1,0 +1,17 @@
+public class Snippet {
+	public boolean rotateString(String s, String goal) {
+	    boolean res = false;
+	    StringBuilder sb = new StringBuilder(s);
+	
+	    for (int i = 0; i < s.length(); i++) {
+	        char rt = sb.charAt(0);
+	        sb.deleteCharAt(0);
+	        sb.append(rt);
+	        if (sb.toString().equals(goal)) {
+	            return true;
+	        }
+	    }
+	    return res;
+	}
+	
+}

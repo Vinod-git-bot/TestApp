@@ -1,0 +1,6 @@
+package vincoll;
+
+class Testa{
+	
+}
+

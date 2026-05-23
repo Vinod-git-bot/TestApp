@@ -1,0 +1,75 @@
+package MAVA;
+
+import java.util.List;
+
+public class Student {
+
+    private int id;
+    private String name;
+    private int roll;
+    private List<String> subject;
+
+    // Default Constructor
+    public Student() {
+    }
+
+    // Parameterized Constructor
+    public Student(int id, String name, int roll, List<String> subject) {
+        this.id = id;
+        this.name = name;
+        this.roll = roll;
+        this.subject = subject;
+    }
+
+    // Getter and Setter for id
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    // Getter and Setter for name
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    // Getter and Setter for roll
+    public int getRoll() {
+        return roll;
+    }
+
+    public void setRoll(int roll) {
+        this.roll = roll;
+    }
+
+    // Getter and Setter for subject
+    public List<String> getSubject() {
+        return subject;
+    }
+
+    public void setSubject(List<String> subject) {
+        this.subject = subject;
+    }
+
+    // toString()
+    @Override
+    public String toString() {
+        return "Student{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", roll=" + roll +
+                ", subject=" + subject +
+                '}';
+    }
+}
+public class StreamA {
+	public static void main(String[] args) {
+		
+	}
+}

@@ -1,0 +1,10 @@
+package vinod;
+
+import javax.servlet.http.HttpServlet;
+
+public class addServlet extends HttpServlet{
+		
+	public void service() {
+		
+	}
+}

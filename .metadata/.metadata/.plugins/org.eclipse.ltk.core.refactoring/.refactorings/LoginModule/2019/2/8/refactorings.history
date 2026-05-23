@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;LoginModule/WebContent/welocme.jsp&apos; to &apos;welcome.jsp&apos;" description="Rename resource &apos;welocme.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="WebContent/welocme.jsp" name="welcome.jsp" stamp="1550414824039" updateReferences="true"/>
+</session>

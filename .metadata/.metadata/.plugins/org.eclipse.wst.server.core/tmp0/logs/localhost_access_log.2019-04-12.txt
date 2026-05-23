@@ -1,0 +1,16 @@
+127.0.0.1 - - [12/Apr/2019:19:04:54 +0530] "GET / HTTP/1.1" 404 1074
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:15 +0530] "GET /LoginModule/login.jsp HTTP/1.1" 200 389
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:26 +0530] "POST /LoginModule/Login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:26 +0530] "GET /LoginModule/welcome.jsp HTTP/1.1" 200 338
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:29 +0530] "GET /LoginModule/videos.jsp HTTP/1.1" 200 355
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:47 +0530] "GET /LoginModule/welcome.jsp HTTP/1.1" 200 338
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:54 +0530] "POST /LoginModule/Logout HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:05:54 +0530] "GET /LoginModule/login.jsp HTTP/1.1" 200 389
+127.0.0.1 - - [12/Apr/2019:19:16:38 +0530] "GET / HTTP/1.1" 404 1074
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:16:51 +0530] "GET /LoginModule/login.jsp HTTP/1.1" 200 389
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:16:59 +0530] "POST /LoginModule/Login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:16:59 +0530] "GET /LoginModule/welcome.jsp HTTP/1.1" 200 338
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:17:06 +0530] "POST /LoginModule/Logout HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:17:06 +0530] "GET /LoginModule/login.jsp HTTP/1.1" 200 389
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:17:14 +0530] "POST /LoginModule/Login HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [12/Apr/2019:19:17:14 +0530] "GET /LoginModule/welcome.jsp HTTP/1.1" 200 339
